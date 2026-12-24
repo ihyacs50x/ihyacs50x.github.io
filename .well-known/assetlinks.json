@@ -1,13 +1,11 @@
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "id.ihyadigital.amalyaumi",
       "sha256_cert_fingerprints": [
-                "03:C5:5E:07:16:83:53:EE:B1:D3:36:42:0E:F5:39:E7:0C:D5:08:20:A3:87:21:7D:5E:86:DD:AD:5A:23:88:27"
+        "03:C5:5E:D7:16:83:53:EE:B1:D3:36:42:0E:F5:39:E7:0C:D5:08:20:A3:87:21:7D:5E:86:DD:AD:5A:23:8B:27"
       ]
     }
   }
